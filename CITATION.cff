@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you reference these technical records or exact verification scripts, please cite this repository as below."
+title: "Exact Graph-Bicycle Complexity of Pure Two-Body Kicked Ising Models and Unconditional Arbitrary-Dimension Finite-Fidelity Crossing-Entanglement Lower Bounds"
+authors:
+  - name: "Coglib Research Group"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: CC-BY-4.0
+repository-code: "https://github.com/Hamiogian/kicked-ising-bicycle-crossing-entanglement"
+keywords:
+  - quantum-computing
+  - quantum-information
+  - quantum-many-body
+  - kicked-ising
+  - floquet
+  - entanglement
+  - tensor-networks
+  - clifford-t
+  - graph-theory
+  - bicycle-space
+  - quantum-complexity
+  - arithmetic-tensor-geometry

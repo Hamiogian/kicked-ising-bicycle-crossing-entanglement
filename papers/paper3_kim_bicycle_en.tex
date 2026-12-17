@@ -1,0 +1,426 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfglyphtounicode{parenleftbig}{0028}\pdfglyphtounicode{parenrightbig}{0029}
+\pdfglyphtounicode{parenleftBig}{0028}\pdfglyphtounicode{parenrightBig}{0029}
+\pdfglyphtounicode{parenleftbigg}{0028}\pdfglyphtounicode{parenrightbigg}{0029}
+\pdfglyphtounicode{parenleftBigg}{0028}\pdfglyphtounicode{parenrightBigg}{0029}
+\pdfglyphtounicode{bracketleftbig}{005B}\pdfglyphtounicode{bracketrightbig}{005D}
+\pdfglyphtounicode{bracketleftBig}{005B}\pdfglyphtounicode{bracketrightBig}{005D}
+\pdfglyphtounicode{bracketleftbigg}{005B}\pdfglyphtounicode{bracketrightbigg}{005D}
+\pdfglyphtounicode{bracketleftBigg}{005B}\pdfglyphtounicode{bracketrightBigg}{005D}
+\pdfglyphtounicode{braceleftbig}{007B}\pdfglyphtounicode{bracerightbig}{007D}
+\pdfglyphtounicode{braceleftBig}{007B}\pdfglyphtounicode{bracerightBig}{007D}
+\pdfglyphtounicode{braceleftbigg}{007B}\pdfglyphtounicode{bracerightbigg}{007D}
+\pdfglyphtounicode{braceleftBigg}{007B}\pdfglyphtounicode{bracerightBigg}{007D}
+\pdfglyphtounicode{floorleftbig}{230A}\pdfglyphtounicode{floorrightbig}{230B}
+\pdfglyphtounicode{floorleftBig}{230A}\pdfglyphtounicode{floorrightBig}{230B}
+\pdfglyphtounicode{floorleftbigg}{230A}\pdfglyphtounicode{floorrightbigg}{230B}
+\pdfglyphtounicode{floorleftBigg}{230A}\pdfglyphtounicode{floorrightBigg}{230B}
+\pdfglyphtounicode{ceilingleftbig}{2308}\pdfglyphtounicode{ceilingrightbig}{2309}
+\pdfglyphtounicode{ceilingleftBig}{2308}\pdfglyphtounicode{ceilingrightBig}{2309}
+\pdfglyphtounicode{ceilingleftbigg}{2308}\pdfglyphtounicode{ceilingrightbigg}{2309}
+\pdfglyphtounicode{ceilingleftBigg}{2308}\pdfglyphtounicode{ceilingrightBigg}{2309}
+\pdfglyphtounicode{angbracketleftbig}{27E8}\pdfglyphtounicode{angbracketrightbig}{27E9}
+\pdfglyphtounicode{angbracketleftBig}{27E8}\pdfglyphtounicode{angbracketrightBig}{27E9}
+\pdfglyphtounicode{angbracketleftbigg}{27E8}\pdfglyphtounicode{angbracketrightbigg}{27E9}
+\pdfglyphtounicode{angbracketleftBigg}{27E8}\pdfglyphtounicode{angbracketrightBigg}{27E9}
+\pdfglyphtounicode{summationtext}{2211}\pdfglyphtounicode{summationdisplay}{2211}
+\pdfglyphtounicode{producttext}{220F}\pdfglyphtounicode{productdisplay}{220F}
+\pdfglyphtounicode{integraltext}{222B}\pdfglyphtounicode{integraldisplay}{222B}
+\pdfglyphtounicode{uniontext}{22C3}\pdfglyphtounicode{uniondisplay}{22C3}
+\pdfglyphtounicode{intersectiontext}{22C2}\pdfglyphtounicode{intersectiondisplay}{22C2}
+\pdfglyphtounicode{circleplustext}{2A01}\pdfglyphtounicode{circleplusdisplay}{2A01}
+\pdfglyphtounicode{circlemultiplytext}{2A02}\pdfglyphtounicode{circlemultiplydisplay}{2A02}
+\pdfglyphtounicode{coproducttext}{2210}\pdfglyphtounicode{coproductdisplay}{2210}
+\pdfglyphtounicode{radicalbig}{221A}\pdfglyphtounicode{radicalBig}{221A}
+\pdfglyphtounicode{radicalbigg}{221A}\pdfglyphtounicode{radicalBigg}{221A}
+\pdfglyphtounicode{bracelefttp}{23A7}\pdfglyphtounicode{braceleftmid}{23A8}
+\pdfglyphtounicode{braceleftbt}{23A9}\pdfglyphtounicode{braceex}{23AA}
+\pdfglyphtounicode{bracerighttp}{23AB}\pdfglyphtounicode{bracerightmid}{23AC}
+\pdfglyphtounicode{bracerightbt}{23AD}
+\pdfglyphtounicode{parenlefttp}{239B}\pdfglyphtounicode{parenleftex}{239C}\pdfglyphtounicode{parenleftbt}{239D}
+\pdfglyphtounicode{parenrighttp}{239E}\pdfglyphtounicode{parenrightex}{239F}\pdfglyphtounicode{parenrightbt}{23A0}
+\pdfglyphtounicode{bracketlefttp}{23A1}\pdfglyphtounicode{bracketleftex}{23A2}\pdfglyphtounicode{bracketleftbt}{23A3}
+\pdfglyphtounicode{bracketrighttp}{23A4}\pdfglyphtounicode{bracketrightex}{23A5}\pdfglyphtounicode{bracketrightbt}{23A6}
+\pdfgentounicode=1
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\emergencystretch=1.5em
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\T}{\mathcal{T}}
+\newcommand{\B}{\mathcal{B}}
+\newcommand{\Cspace}{\mathcal{C}}
+\newcommand{\Zspace}{\mathcal{Z}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\sde}{\operatorname{sde}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\lcm}{\operatorname{lcm}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\abs}[1]{\lvert #1 \rvert}
+\let\origmapsto\mapsto
+\DeclareRobustCommand{\mapsto}{\mathrel{\pdfliteral direct{/Span << /ActualText <FEFF21A6> >> BDC}\origmapsto\pdfliteral direct{EMC}}}
+
+\title{\textbf{Exact Graph-Bicycle Complexity, Dimensional Parity Transitions, and All-Time Ballistic Magic in Pure Two-Body Kicked Ising Dynamics}}
+
+\author{Coglib Research Group\\
+\small Phase 2 Technical Record --- Paper III}
+
+\date{December 17, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{quote}
+\small\noindent\textbf{Attribution, Scope \& Literature Dependency Notice.}
+All theorems, proofs, and exact integer certificates in this manuscript were derived and adversarially audited across two AI model families (Gemini 4 Neon and GPT-6.3 Astra) operating as the Coglib Research Group (no human personal authorship is claimed). This manuscript is released solely as an open, non-peer-reviewed technical record and does not compete with or claim formal peer-reviewed publication or blanket priority over concurrent literature; we warmly welcome human researchers who independently verify, reconstruct, extend, or integrate these results to bring them into formal peer-reviewed literature under their own scholarly responsibility, in accordance with journal authorship and disclosure policies (with transparent citation to this record where appropriate). Apart from the standard Pauli Transfer Matrix (PTM) definition~\cite{GKMR14} and the single-step $C_4$ Lagrangian-degree deduction in Theorem~\ref{thm:phase}(3) citing Companion Paper~II~\cite{CRGII} (Zenodo Concept DOI \texttt{10.5281/zenodo.25321646}, for which Remark~\ref{rem:c4-direct} also provides a self-contained proof), all theorems and proofs in this paper are completely self-contained. We strictly separate exact borrowed-ancilla Clifford+$T$ synthesis count $\T_{\mathrm{borrowed}}$, ancilla-free count $\T$, and PTM denominator exponent $\sde_{\sqrt{2}}$ throughout (Section~\ref{sec:scope}); clean-ancilla circuits leaving unconstrained orthogonal subspaces are outside the scope of $\T_{\mathrm{borrowed}}$.
+\end{quote}
+
+\begin{abstract}
+We determine the exact $2$-adic Pauli Transfer Matrix (PTM) complexity and borrowed-ancilla Clifford+$T$ synthesis lower bounds for pure two-body kicked quantum Ising dynamics on arbitrary finite simple graphs $G = (V, E)$,
+\[
+U_G := \prod_{e = \{u,v\} \in E} \exp\!\left(i\frac{\pi}{8} Z_u Z_v\right),
+\qquad
+U_{\mathrm{KIM}}(G) := U_G H^{\otimes N},
+\]
+with zero three-body interactions and zero longitudinal fields (each edge gate requires exactly one $T$-gate via $\exp(i\frac{\pi}{8}Z_u Z_v) = e^{i\frac{\pi}{8}}\mathrm{CNOT}_{u\to v}(I\otimes T_v^\dagger)\mathrm{CNOT}_{u\to v}$).
+\begin{enumerate}
+\item \textbf{Exact Graph-Bicycle Formula (Theorem~\ref{thm:bicycle}):} For every simple graph $G$ on $N$ vertices and every Pauli input $(a,b) \in \F_2^N \times \F_2^N$, setting $\rho := \sqrt{2}$, the column denominator exponent of $R_{U_G}$ is independent of $b$ and equals $\sde_\rho(R_{U_G}|_{\text{col }(a,b)}) = r(G_a) - \dim_{\F_2}\B(G_a) = \rank_{\F_2}(L_{G_a})$, where $G_a = (V, E(a))$ is the bipartite cut subgraph, $\B(G_a) = \Cspace_1(G_a) \cap \Zspace_1(G_a)$ is its bicycle space, and $\dim\B(H) = N - \rank_{\F_2}(L_H) - \kappa(H)$.
+\item \textbf{All-Time Ballistic Growth and Zero-Gap Exact Compilation (Theorem~\ref{thm:ballistic}):} For every connected bipartite graph $G$ with \emph{odd} $N$ and $\dim\B(G) = 0$, the unique active top-layer closed path starting at either checkerboard Pauli $(a_*, a_*)$ is the constant self-loop, proving $s_T(U_{\mathrm{KIM}}(G)) := \sde_\rho(R_{U_{\mathrm{KIM}}(G)^T}) = (N - 1)T$ and $(N-1)T \le \T_{\mathrm{borrowed}}(U_{\mathrm{KIM}}(G)^T) \le \abs{E}\,T$ for all $T \ge 1$. For every odd-vertex tree (including every odd 1D open chain $P_{2k+1}$), upper and lower bounds coincide with \emph{zero gap} for all time: $\T_{\mathrm{borrowed}}(U_{\mathrm{KIM}}(G)^T) = \T(U_{\mathrm{KIM}}(G)^T) = (N - 1)T$.
+\item \textbf{Arbitrary-Dimension Jordan-Block Grid Formula, 3D Counterexamples, and Mersenne Families (Theorem~\ref{thm:grids}):} Writing $L_i = a_i m_i$ ($a_i = 2^{v_2(L_i)}$, $m_i$ odd), the path Laplacian factors as $\det(xI + L_{P_{L_i}}) = (x Q_{m_i}(x)^2)^{a_i}$ with a single Jordan block per distinct root $\lambda \in \Lambda_{L_i}$ of length $b_{L_i}(0) = a_i$ and $b_{L_i}(\lambda \ne 0) = 2a_i$, yielding $\dim\B(P_{L_1}\square\cdots\square P_{L_D}) = \sum_{\sum \lambda_i = 0} \bigl(\prod_i b_{L_i}(\lambda_i) / \max_i b_{L_i}(\lambda_i)\bigr) - 1$ for all $D \ge 1$ and arbitrary parities. This proves $\dim\B(P_{L_1}\square P_{L_2}) = \gcd(L_1, L_2) - 1$, refutes naive pairwise coprimality in $D=3$ via $(3,11,31)$ ($\dim\B=20$), $(7,19,27)$ ($36$), and $(9,11,31)$ ($20$), and establishes infinite ballistic Mersenne boxes $L_i = 2^{q_i}-1$ ($q_1,\dots,q_D \ge 3$ pairwise-coprime odd) in every dimension $D \ge 1$.
+\item \textbf{Localized Boundary-Defect Perturbation and 2D Thermodynamic Limit (Theorem~\ref{thm:defect}):} An exact localized recursion $E_{j+1} = D B_j (H^{\otimes S_j} E_j H^{\otimes S_j}) B_j^\dagger$ proves, for $U_L := U_{\mathrm{KIM}}(P_L\square P_L)$ ($L \ge 3$), $\T_{\mathrm{borrowed}}(U_L^T) \ge s_T(U_L) \ge ((L-1)(L-3)-1)T - 8 L T^2$, giving exact $\sde_\rho$ density limit $1$ and borrowed-ancilla $T$-gate density $\liminf/\limsup \in [1, 2]$ for $T = o(L)$, together with existence of the fixed-$T$ spatial gate-density limit in $[1, 2]$.
+\item \textbf{Parity Phase Diagram, All-Time $P_4$ Proof, and Tight $C_4$ Lagrangian Degree (Theorem~\ref{thm:phase}):} We certify exact Clifford / PTM-identity revivals for $P_2$ ($4/16$), $K_4$ ($\dim\B = 2$, $12/48$), and $C_4$ ($24/24$), prove $s_T(U_{\mathrm{KIM}}(P_4)) = T + 4$ for \emph{all} $T \ge 2$ ($s_1 = 3$) via exact $15$-block Newton identities and Cayley--Hamilton mod $\rho$, and prove $\mathfrak{d}(f_{U_{C_4}}) = 1$, locking $\T_{\mathrm{borrowed}}(U_{C_4}) = 4 > 2 = s(U_{C_4})$.
+\end{enumerate}
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Understanding whether interacting Floquet quantum dynamics can undergo exact circuit compression, destructive interference, or Clifford revival---versus sustaining ballistic growth of non-Clifford (``magic'') circuit complexity---is a central problem linking non-equilibrium many-body physics and fault-tolerant quantum compilation. In our Phase~1 work~\cite{CRGI}, thermodynamic-limit $2$-adic Floquet complexity was established for one-dimensional kicked spin chains with \emph{three-body} diagonal interactions ($\mathrm{CCZ}$ phases), using $2$-adic Newton polygons and a $4 \times 4$ spatial transfer matrix.
+
+A far more physically canonical model is the \emph{pure two-body kicked quantum Ising model (KIM)} on an arbitrary finite simple graph $G = (V, E)$,
+\[
+U_{\mathrm{KIM}}(G) := U_G H^{\otimes N}, \qquad U_G := \prod_{e = \{u,v\} \in E} \exp\!\left(i\frac{\pi}{8} Z_u Z_v\right),
+\]
+involving only nearest-neighbor Ising $Z_u Z_v$ couplings at the Clifford+$T$ angle $\theta = \pi/8$ (one $T$-gate per bond, zero longitudinal field, zero three-body couplings) alternated with a transverse Hadamard kick $H^{\otimes N}$. Unlike the real-sign diagonal unitaries of~\cite{CRGI}, $U_G$ has diagonal phases valued in $\mu_{16}$ (generically non-real, becoming $\mu_8$-valued after stripping the global phase $e^{i\abs{E}\pi/8}$) and acts on arbitrary interaction graphs and spatial dimensions $D \ge 1$.
+
+We show that the single-step $2$-adic PTM complexity of $U_G$ is governed by the $\F_2$-Laplacian ranks $\rank_{\F_2}(L_{G_a}) = r(G_a) - \dim_{\F_2}\B(G_a)$ of the cut subgraphs $G_a$, where $\B(H) = \Cspace_1(H) \cap \Zspace_1(H)$ is the $\F_2$-bicycle space~\cite{Sha75,RR78}, and that $\dim\B(G) = 0$ on odd-vertex connected bipartite graphs furnishes a sharp multi-step sufficient condition for all-time ballistic growth. This framework yields an exact column formula on every simple graph (Theorem~\ref{thm:bicycle}, exhaustively checked over all $33{,}866$ $(G,a)$ cut pairs at $b=0$ for $N \le 5$, all $16{,}932$ full-edge $(G,a,b)$ columns, and all $1{,}074$ zero-bicycle top-layer pairs for $N \le 4$), all-time ballistic growth and zero-gap exact compilation on odd-vertex trees (Theorem~\ref{thm:ballistic}), a complete characteristic-$2$ Jordan-block spectral formula for all $D$-dimensional grids uncovering 3D pairwise-coprime resonances alongside infinite Mersenne ballistic families (Theorem~\ref{thm:grids}), an exact localized boundary-defect recursion yielding the arbitrary 2D $L \times L$ thermodynamic limit (Theorem~\ref{thm:defect}), and a parity phase diagram featuring an all-time proof for $P_4$ and a tight $\mathfrak{d}=1$ synthesis bound on $C_4$ (Theorem~\ref{thm:phase}).
+
+\section{Preliminaries, Exact \texorpdfstring{$1$-$T$}{1-T} Edge Identity, and PTM Conventions}
+\label{sec:prelim}
+
+Let $G = (V, E)$ be a finite undirected simple graph with $N = \abs{V} \ge 1$ vertices (isolated vertices are counted in both $N$ and the component count $\kappa(G)$). Denote the $N$-qubit Pauli phase space by $W := \F_2^{2N}$ (distinct from the vertex set $V$), equipped with $[(a,b),(a',b')] := a \cdot b' + b \cdot a' \pmod 2$. For $x = (a, b) \in W$, let $H_{a,b} := i^{\abs{a \wedge b}} X^a Z^b$ be the Hermitian Pauli basis ($\abs{a \wedge b} = \sum_q a_q b_q$). For an $N$-qubit unitary $U$, its Pauli Transfer Matrix (PTM)~\cite{GKMR14} is the $4^N \times 4^N$ real orthogonal matrix
+\[
+(R_U)_{(a',b'),\, (a,b)} := 2^{-N}\Tr\!\big(H_{a',b'}\, U H_{a,b} U^\dagger\big).
+\]
+Put $\rho := \sqrt{2}$ with valuation $v_\rho(\rho) = 1$, $v_\rho(2) = 2$, $v_\rho(0) = \infty$ on $\Z[\rho, \rho^{-1}]$. For any $N$-qubit unitary $U$ whose PTM entries lie in $\Z[\rho, \rho^{-1}]$ (in particular, every Clifford+$T$ unitary), define
+\[
+s(U) := \sde_\rho(R_U) := \min\big\{m \in \Z_{\ge 0} : \rho^m R_U \in \Z[\rho]^{4^N \times 4^N}\big\}, \qquad s_T(U) := s(U^T),
+\]
+and analogously $\sde_\rho(R_U|_{\text{col }(a,b)})$. Let $M_U := (\rho^{s(U)} R_U) \bmod \rho \in \F_2^{4^N \times 4^N}$ have indicator $f_U(x, y) := (M_U)_{y, x}$ on $W \oplus W$ (equipped with $\Omega((x,y),(x',y')) := [x,x']+[y,y']$). Following~\cite{CRGII}, the \emph{symplectic Lagrangian degree} is
+\[
+\mathfrak{d}(f_U) := \min_{\mathcal{L} \subset W \oplus W \text{ Lagrangian}} \; \max_{z \in W \oplus W} \deg_{\F_2}\!\big(f_U|_{z + \mathcal{L}}\big)
+\qquad (\deg_{\F_2}(0) := -\infty).
+\]
+Following~\cite{CRGI,CRGII}, $\T(U)$ denotes the minimum $T^{\pm 1}$ count of an ancilla-free, measurement-free Clifford+$T$ circuit implementing $e^{i\phi} U$, and $\T_{\mathrm{borrowed}}(U) := \inf_{a \ge 0} \T(U \otimes I_{2^a})$ allows any finite number of borrowed ancillas acting strictly as $e^{i\phi} U \otimes I_{2^a}$ on the extended space.
+
+\begin{lemma}[Exact $1$-$T$ Edge Identity and Borrowed-Ancilla Bound]
+\label{lem:one-t}
+\leavevmode
+\begin{enumerate}
+\item For any two distinct qubits $u, v$,
+\[
+\exp\!\left(i\frac{\pi}{8} Z_u Z_v\right) = e^{i\frac{\pi}{8}}\,\mathrm{CNOT}_{u \to v}\,(I \otimes T_v^\dagger)\,\mathrm{CNOT}_{u \to v},
+\]
+where $T = \diag(1, e^{i\pi/4})$. Hence $\T(U_G) \le \abs{E}$ and $\T_{\mathrm{borrowed}}(U_{\mathrm{KIM}}(G)^T) \le \T(U_{\mathrm{KIM}}(G)^T) \le \abs{E}\,T$.
+\item For every Clifford+$T$ unitary $U$, $\T_{\mathrm{borrowed}}(U) \ge s(U)$ with exact prefactor $1$. Moreover, $\T_{\mathrm{borrowed}}$ is subadditive ($\T_{\mathrm{borrowed}}(XY) \le \T_{\mathrm{borrowed}}(X) + \T_{\mathrm{borrowed}}(Y)$), inverse-invariant ($\T_{\mathrm{borrowed}}(X^\dagger) = \T_{\mathrm{borrowed}}(X)$), and Clifford-invariant.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) On computational basis states $\lvert x_u x_v\rangle$, $Z_u Z_v$ has eigenvalue $(-1)^{x_u \oplus x_v}$, so $\exp(i\frac{\pi}{8}Z_u Z_v)$ applies $e^{i\pi/8}$ when $x_u \oplus x_v = 0$ and $e^{-i\pi/8} = e^{i\pi/8} e^{-i\pi/4}$ when $x_u \oplus x_v = 1$, matching $e^{i\pi/8}\mathrm{CNOT}_{u\to v}(I\otimes T_v^\dagger)\mathrm{CNOT}_{u\to v}$.
+(2) Every Clifford PTM is a signed permutation matrix, while $R_{T^{\pm 1}}$ has denominator $\rho$ on its $\{X, Y\}$ block and $1$ elsewhere~\cite{GKMR14}. Matrix multiplication yields $s(AB) \le s(A) + s(B)$, and $R_{U \otimes I_{2^a}} = R_U \otimes I_{4^a}$ preserves $s(\cdot)$. Thus any $t$-gate borrowed-ancilla implementation of $e^{i\phi} U \otimes I_{2^a}$ satisfies $s(U) \le t$. Padding two implementations to a common ancilla count gives subadditivity, and reversing/inverting gates gives inverse invariance.
+\end{proof}
+
+\begin{remark}
+While~\cite[Theorem~1]{GKMR14} gives an exact equality between $T$-count and $\sde_\rho$ only for single-qubit unitaries, the multi-qubit lower bound $\T_{\mathrm{borrowed}}(U) \ge s(U)$ with prefactor $1$ is the direct consequence proved in Lemma~\ref{lem:one-t}(2); note $v_\rho(2) = 2$, so $v_2$ cannot replace $v_\rho$ without a factor of $2$.
+\end{remark}
+
+\section{Exact Graph-Bicycle Complexity and Ballistic Growth}
+\label{sec:bicycle}
+
+For a simple graph $H = (V, E_H)$ on $N$ vertices with vertex--edge incidence matrix $B \in \F_2^{V \times E_H}$, let $\Cspace_1(H) := \im_{\F_2}(B^{\mathsf t})$ be its cut space (dimension $r(H) = N - \kappa(H)$), $\Zspace_1(H) := \ker_{\F_2}(B)$ its cycle space (dimension $b(H) = \abs{E_H} - r(H)$), $\B(H) := \Cspace_1(H) \cap \Zspace_1(H)$ its bicycle space (dimension $h(H) := \dim_{\F_2}\B(H)$), and $L_H := B B^{\mathsf t} \in \F_2^{V \times V}$ its $\F_2$-Laplacian (diagonal $\deg_H(v) \bmod 2$, off-diagonal adjacency).
+
+\begin{theorem}[Exact Graph-Bicycle Column Formula]
+\label{thm:bicycle}
+\begin{enumerate}
+\item For every simple graph $H$ on $N$ vertices,
+\[
+\dim_{\F_2}\B(H) = \dim_{\F_2}\ker(L_H) - \kappa(H) = N - \rank_{\F_2}(L_H) - \kappa(H).
+\]
+\item For every simple graph $G = (V, E)$ and every Pauli input $(a, b) \in \F_2^N \times \F_2^N$, let $E(a) := \{\{u, v\} \in E : a_u \oplus a_v = 1\}$ and $G_a := (V, E(a))$. Then
+\[
+\sde_\rho\!\big(R_{U_G}\big|_{\mathrm{col}\,(a,b)}\big) = r(G_a) - \dim_{\F_2}\B(G_a) = \rank_{\F_2}(L_{G_a}),
+\]
+independent of $b$.
+\item Whenever $\dim_{\F_2}\B(G_a) = 0$, the top-layer entries of column $(a, b)$ satisfy
+\[
+\big(\rho^{r(G_a)} R_{U_G}\big)_{(a',b'),\, (a,b)} \equiv \one_{a' = a}\,\one_{b \oplus b' \in \im_{\F_2}(B_{G_a})} \pmod{\rho}.
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) A vector $f \in \F_2^V$ lies in $\ker(B^{\mathsf t})$ iff it is constant on each component of $H$, so $\dim\ker(B^{\mathsf t}) = \kappa(H)$. Since $\ker(B^{\mathsf t}) \subseteq \ker(BB^{\mathsf t}) = \ker(L_H)$ and $B^{\mathsf t}(\ker L_H) = \im(B^{\mathsf t}) \cap \ker(B) = \B(H)$, rank--nullity yields $\dim\B(H) = \dim\ker(L_H) - \kappa(H) = N - \rank_{\F_2}(L_H) - \kappa(H)$.
+
+(2) Edges outside $E(a)$ commute with $H_{a,b}$, while each $e \in E(a)$ conjugates $H_{a,b}$ to $\rho^{-1}(H_{a,b} + i Z_e H_{a,b})$. Since all $Z_e$ commute pairwise and anticommute with $H_{a,b}$,
+\[
+U_G H_{a,b} U_G^\dagger = \rho^{-\abs{E(a)}} \sum_{F \subseteq E(a)} i^{\abs{F}} Z^{\partial F} H_{a,b},
+\]
+where $\partial F = B_{G_a} F \in \F_2^N$. Grouping subsets in a fixed coset $F_0 + \Zspace_1(G_a)$ fixes $\partial F = \partial F_0$ and hence the output Pauli $H_{a,\, b \oplus \partial F_0}$. Because $G_a$ is bipartite, every $C \in \Zspace_1(G_a)$ has even cardinality, so $q(C) := (\abs{C}/2) \bmod 2$ satisfies $i^{\abs{F_0 \oplus C}} = i^{\abs{F_0}}(-1)^{q(C) + F_0 \cdot C}$. Thus each coset coefficient equals $\rho^{-\abs{E(a)}}$ times a unit phase times $S(F_0) := \sum_{C \in \Zspace_1(G_a)} (-1)^{q(C) + F_0 \cdot C}$. Squaring and setting $C' = C \oplus D$ yields
+\[
+S(F_0)^2 = \sum_{D \in \Zspace_1(G_a)} (-1)^{q(D) + F_0 \cdot D} \sum_{C \in \Zspace_1(G_a)} (-1)^{C \cdot D} = 2^{b(G_a)} \sum_{D \in \B(G_a)} (-1)^{q(D) + F_0 \cdot D},
+\]
+because $\Zspace_1(G_a)^\perp = \Cspace_1(G_a)$. On $\B(G_a) \subseteq \Zspace_1(G_a) \cap \Zspace_1(G_a)^\perp$, every pair satisfies $D_1 \cdot D_2 = 0$, so $q|_{\B(G_a)}$ is $\F_2$-linear. Hence the sum over $\B(G_a)$ is either $0$ or $2^{h(G_a)}$, so every nonzero coset satisfies $\abs{S(F_0)} = \rho^{b(G_a) + h(G_a)}$. Unit norm of the column guarantees at least one nonzero coset; dividing by $\rho^{\abs{E(a)}}$ gives exact denominator exponent $\abs{E(a)} - b(G_a) - h(G_a) = r(G_a) - h(G_a) = \rank_{\F_2}(L_{G_a})$.
+
+(3) When $h(G_a) = 0$, the sum over $\B(G_a) = \{0\}$ equals $1$ for every coset, so every $c \in \im_{\F_2}(B_{G_a})$ has $\abs{S(F_0)} = \rho^{b(G_a)}$ and therefore yields $\pm 1 \equiv 1 \pmod{\rho}$ after scaling by $\rho^{r(G_a)}$.
+\end{proof}
+
+\begin{theorem}[All-Time Ballistic Growth and Zero-Gap Tree Compilation]
+\label{thm:ballistic}
+Let $G = (V, E)$ be a connected bipartite simple graph on an \emph{odd} number of vertices $N$ with $\dim_{\F_2}\B(G) = 0$, and let $a_* \in \F_2^N$ be either bipartition indicator vector of $G$. Then:
+\begin{enumerate}
+\item For every $T \ge 1$, the diagonal $(a_*, a_*)$ entry of $\rho^{(N-1)T} R_{U_{\mathrm{KIM}}(G)^T}$ equals $1 \pmod{\rho}$.
+\item For every $T \ge 1$,
+\[
+s_T\!\big(U_{\mathrm{KIM}}(G)\big) = (N - 1)T,
+\qquad
+(N - 1)T \le \T_{\mathrm{borrowed}}\!\big(U_{\mathrm{KIM}}(G)^T\big) \le \T\!\big(U_{\mathrm{KIM}}(G)^T\big) \le \abs{E}\,T.
+\]
+\item If $G$ is any odd-vertex tree (in particular, any odd-length 1D open kicked Ising chain $P_{2k+1}$; for $N=1$ all quantities equal $0$), then for every $T \ge 1$,
+\[
+\T_{\mathrm{borrowed}}\!\big(U_{\mathrm{KIM}}(G)^T\big) = \T\!\big(U_{\mathrm{KIM}}(G)^T\big) = s_T\!\big(U_{\mathrm{KIM}}(G)\big) = (N - 1)T.
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{thm:bicycle}(2), $s(U_G|_{\text{col }(a,b)}) \le N - 1$, with equality iff $G_a$ is connected and $\dim\B(G_a) = 0$. Since $G$ is connected and bipartite, connectedness of the spanning bipartite subgraph $G_a$ forces $a \in \{a_*, a_* \oplus \one\}$, whence $G_a = G$ and $\dim\B(G_a) = 0$. Thus $s_1(U_{\mathrm{KIM}}(G)) = N - 1$ and $s_T \le (N - 1)T$.
+
+Let $M := (\rho^{N-1} R_{U_{\mathrm{KIM}}(G)}) \bmod \rho \in \F_2^{4^N \times 4^N}$. Since $H^{\otimes N}$ swaps $(a, b) \mapsto (b, a)$ up to signs and $\im(B_G) = \one^\perp$, Theorem~\ref{thm:bicycle}(3) gives $M_{(a',b'),\, (a,b)} = 1$ iff $b \in \{a_*, a_* \oplus \one\}$, $a' = b$, and $b' \oplus a \in \one^\perp$. Along any nonzero $T$-step closed path $(a_0, b_0) \to \cdots \to (a_T, b_T)$ in $M$ starting and ending at $(a_*, a_*)$, every step $1 \le t \le T$ requires $a_t = b_{t-1}$, $b_t \in \{a_*, a_* \oplus \one\}$, and $b_t \oplus a_{t-1} \in \one^\perp$. Because $N$ is odd, $\one \notin \one^\perp$, so $b_t$ cannot flip between $a_*$ and $a_* \oplus \one$. By induction, $a_t = b_t = a_*$ for all $t$, leaving the constant self-loop as the unique active closed path from $(a_*, a_*)$ to itself; hence $(M^T)_{(a_*,a_*),(a_*,a_*)} = 1$, proving (1). Statements (2) and (3) follow immediately from Lemma~\ref{lem:one-t}.
+\end{proof}
+
+\section{Arbitrary-Dimension Grid Bicycle Spaces and Mersenne Families}
+\label{sec:grids}
+
+For a $D$-dimensional open grid $P_{L_1} \square \cdots \square P_{L_D}$, the $\F_2$-Laplacian is the Kronecker sum $L_{P_{L_1}} \oplus \cdots \oplus L_{P_{L_D}}$. Because $L_{P_L}$ is non-diagonalizable in characteristic~$2$ for $L \ge 2$, algebraic multiplicity can strictly overcount kernel dimension (e.g.\ on $P_3 \square P_3$, zero-sum algebraic multiplicity is $5$ while $\dim\ker L = 3$). Exact Jordan blocks resolve every dimension and parity.
+
+\begin{theorem}[Grid Bicycle Formula, 3D Counterexamples, and Mersenne Families]
+\label{thm:grids}
+\leavevmode
+\begin{enumerate}
+\item Define polynomials $F_0 = 0$, $F_1 = 1$, $F_{n+1} = x F_n + F_{n-1}$ in $\F_2[x]$, and for every odd $m = 2h + 1 \ge 1$ set $Q_m(x) := F_{h+1}(x) + F_h(x)$. Writing any $L \ge 1$ as $L = a m$ with $a = 2^{v_2(L)}$ and $m$ odd,
+\[
+p_L(x) := \det(xI + L_{P_L}) = x F_L(x) = \big(x Q_m(x)^2\big)^a,
+\]
+where $Q_m$ is monic of degree $(m-1)/2$, square-free, satisfies $Q_m(0) = 1$, and has roots $Z(Q_m) = \{\zeta_m^k + \zeta_m^{-k} : 1 \le k \le (m-1)/2\}$ in $\overline{\F}_2$ ($\zeta_m \in \overline{\F}_2$ a primitive $m$-th root of unity, distinct from complex phases). Each distinct eigenvalue $\lambda \in \Lambda_L := \{0\} \cup Z(Q_m)$ of $L_{P_L}$ has a \emph{single} Jordan block over $\overline{\F}_2$, of length $b_L(0) = a$ and $b_L(\lambda) = 2a$ ($\lambda \in Z(Q_m)$).
+\item For every $D \ge 1$ and arbitrary $L_1, \dots, L_D \ge 1$ (odd or even),
+\[
+\dim_{\F_2}\B\!\big(P_{L_1}\square\cdots\square P_{L_D}\big)
+= \sum_{\substack{\lambda_i \in \Lambda_{L_i} \\ \lambda_1 + \cdots + \lambda_D = 0}}
+\frac{\prod_{i=1}^D b_{L_i}(\lambda_i)}{\max_{1 \le i \le D} b_{L_i}(\lambda_i)} - 1.
+\]
+In particular, $\dim_{\F_2}\B(P_{L_1}\square\cdots\square P_{L_D}) = 0$ iff at most one $L_i$ is even and no nonzero tuple in $\prod_i \Lambda_{L_i}$ sums to $0$. (Theorem~\ref{thm:ballistic} additionally requires all $L_i$ odd.)
+\item For all $L_1, L_2 \ge 1$, $\dim_{\F_2}\B(P_{L_1}\square P_{L_2}) = \gcd(L_1, L_2) - 1$.
+\item In $D = 3$, pairwise coprimality of odd side lengths does \emph{not} imply $\dim\B = 0$: the pairwise-coprime odd boxes $(3,11,31)$, $(7,19,27)$, and $(9,11,31)$ have $\dim\B = 20$, $36$, and $20$, respectively.
+\item If odd side lengths $L_1, \dots, L_D$ admit pairwise-coprime integers $d_1, \dots, d_D \ge 1$ with $2^{d_i} \equiv \pm 1 \pmod{L_i}$ and at most one $L_i$ is divisible by $3$, then $\dim_{\F_2}\B(P_{L_1}\square\cdots\square P_{L_D}) = 0$, so Theorem~\ref{thm:ballistic} gives $s_T = ((\prod_i L_i) - 1)T$ for all $T \ge 1$. In particular, for every $D \ge 1$ and any pairwise-coprime odd $q_1, \dots, q_D \ge 3$, the Mersenne box $L_i = 2^{q_i} - 1$ achieves full-speed ballistic growth $s_T = (N - 1)T$ for all $T \ge 1$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) For $L = 1$, $L_{P_1} = (0)$ and $p_1(x) = x = x F_1(x)$. For $L \ge 2$, the leading principal minors $D_i$ ($0 \le i < L$) of $xI + L_{P_L}$ obey $D_0 = 1$, $D_1 = x+1$, $D_i = x D_{i-1} + D_{i-2}$, so $D_i = F_{i+1} + F_i$, giving $p_L = (x+1)D_{L-1} + D_{L-2} = x F_L$. By induction, $F_{u+v} = F_u F_{v+1} + F_{u-1} F_v$, which in characteristic~$2$ implies $F_{2h} = x F_h^2$ and $F_{2h+1} = (F_{h+1} + F_h)^2 = Q_{2h+1}^2$; iterating $p_{2k} = p_k^2$ yields $p_{am} = (x Q_m^2)^a$. Substituting $x = z + z^{-1}$ ($z \in \overline{\F}_2 \setminus \{0, 1\}$) gives $F_m(z+z^{-1}) = (z^m + z^{-m})/(z + z^{-1})$. For odd $m$, the $m-1$ nontrivial $m$-th roots of unity pair into $(m-1)/2 = \deg Q_m$ distinct nonzero values $z + z^{-1}$, proving $Q_m$ is square-free with $Q_m(0) = 1$. Since every superdiagonal entry of $\lambda I + L_{P_L}$ ($L \ge 2$) equals $1$, an eigenvector is uniquely fixed by its first coordinate (and trivially for $L=1$), so $\dim\ker(\lambda I + L_{P_L}) = 1$ for every $\lambda \in \Lambda_L$: each distinct root has a single Jordan block whose length equals its algebraic multiplicity.
+
+(2) Extending scalars to $\overline{\F}_2$ preserves rank. A Kronecker sum of Jordan blocks indexed by $(\lambda_1, \dots, \lambda_D)$ is invertible when $\sum_i \lambda_i \ne 0$. When $\sum_i \lambda_i = 0$, it acts as multiplication by $u := \sum_{i=1}^D y_i$ on $A := \overline{\F}_2[y_1, \dots, y_D]/(y_1^{b_1}, \dots, y_D^{b_D})$, where $b_i = b_{L_i}(\lambda_i)$ are all powers of $2$. Let $r$ maximize $b_r = \max_i b_i$, and put $J := (y_i^{b_i} : i \ne r) \subset \overline{\F}_2[y_1, \dots, y_D]$. Since $b_i \mid b_r$ are powers of $2$, in characteristic~$2$ we have $u^{b_r} = y_r^{b_r} + \sum_{i \ne r} y_i^{b_r} \equiv y_r^{b_r} \pmod{J}$, so $(y_r^{b_r}, J) = (u^{b_r}, J)$ (in particular $u^{b_r} = 0$ in $A$). With inverse substitution $y_r = u + \sum_{i \ne r} y_i$, replacing $y_r$ by $u$ gives $A \cong \overline{\F}_2[u, \{y_i\}_{i \ne r}]/(u^{b_r}, \{y_i^{b_i}\}_{i \ne r})$, where $\ker(\cdot\,u)$ is spanned by $u^{b_r - 1}\prod_{i \ne r} y_i^{e_i}$ ($0 \le e_i < b_i$), of dimension $(\prod_i b_i)/\max_i b_i$. Summing over zero-sum tuples and subtracting $\kappa = 1$ proves (2). The zero tuple contributes $(\prod_i a_i)/\max_i a_i$, which equals $1$ iff at most one $L_i$ is even.
+
+(3) For $D = 2$, $\lambda_1 + \lambda_2 = 0 \iff \lambda_1 = \lambda_2$. Setting $g = \gcd(m_1, m_2)$, there are $(g-1)/2$ common nonzero roots, each contributing $2\min(a_1, a_2)$, plus $\min(a_1, a_2)$ from $(0,0)$, totaling $g\min(a_1, a_2) = \gcd(L_1, L_2)$.
+
+(4) For $(3,11,31)$, $Q_3(1)=0$; in $\F_{32} = \F_2[t]/(t^5+t^4+t^2+t+1)$, $\alpha = t$ is a root of $Q_{11}(x) = x^5 + x^4 + x^2 + x + 1$ and $\beta = \alpha+1$ is a root of $x^5+x^2+1 \mid Q_{31}(x)$, giving $1+\alpha+\beta=0$ and its Frobenius orbit of length $5$ (including itself), each contributing $2^3/2 = 4$, so $\dim\B = 20$. All three counterexamples are verified by both full-graph GF(2) elimination and splitting-field root sums (Table~\ref{tab:3d}).
+
+(5) For $D = 1$, $P_{L_1}$ is a tree so $\dim\B = 0$ immediately (empty $\lcm = 1$). For $D \ge 2$, $2^{d_i} \equiv \pm 1 \pmod{L_i}$ with $L_i$ odd implies Frobenius $z \mapsto z^{2^{d_i}} = z^{\pm 1}$ fixes $z + z^{-1}$, so $\Lambda_{L_i} \subseteq \F_{2^{d_i}}$. Whenever $\sum_j \lambda_j = 0$, pairwise coprimality of $d_j$ gives
+\[
+\lambda_i = \sum_{j \ne i} \lambda_j \in \F_{2^{d_i}} \cap \F_{2^{\lcm_{j \ne i} d_j}} = \F_2
+\]
+for every $i$. Since $1 \in \Lambda_{L_i} \iff (\exists\, L_i\text{-th root } z \in \overline{\F}_2 \text{ with } z^2 + z + 1 = 0) \iff 3 \mid L_i$ and at most one $L_i$ is divisible by $3$, at most one $\lambda_i$ can be $1$, forcing $\lambda_1 = \cdots = \lambda_D = 0$. For $L_i = 2^{q_i}-1$ ($q_i \ge 3$ odd, pairwise coprime), $2^{q_i} \equiv 1 \pmod{L_i}$ and $L_i \equiv 1 \pmod 3$.
+\end{proof}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrlrrl@{}}
+\toprule
+3D / 4D Grid & $N$ & $\rank_{\F_2}(L)$ & Splitting Field / Criterion & NZ Tuples & $\dim\B$ & Ballistic $s_T$ \\
+\midrule
+$(3, 11, 31)$ & $1{,}023$ & $1{,}002$ & $\F_{2^5}$ ($x^5+x^4+x^2+x+1$) & $5\,(\times 4)$ & $\mathbf{20}$ & non-full-speed (res.) \\
+$(7, 19, 27)$ & $3{,}591$ & $3{,}554$ & $\F_{2^9}$ ($x^9+x^4+1$) & $9\,(\times 4)$ & $\mathbf{36}$ & non-full-speed (res.) \\
+$(9, 11, 31)$ & $3{,}069$ & $3{,}048$ & $\F_{2^{15}}$ ($x^{15}+x+1$, $3\mid 9$) & $5\,(\times 4)$ & $\mathbf{20}$ & non-full-speed (res.) \\
+$(3, 5, 7)$ & $105$ & $104$ & Thm.~\ref{thm:grids}(5), $d=(1,2,3)$ & $0$ & $\mathbf{0}$ & $104\,T$ ($\forall T\ge 1$) \\
+$(3, 7, 31)$ & $651$ & $650$ & Thm.~\ref{thm:grids}(5), $d=(1,3,5)$ & $0$ & $\mathbf{0}$ & $650\,T$ ($\forall T\ge 1$) \\
+$(5, 7, 31)$ & $1{,}085$ & $1{,}084$ & Thm.~\ref{thm:grids}(5), $d=(2,3,5)$ & $0$ & $\mathbf{0}$ & $1{,}084\,T$ ($\forall T\ge 1$) \\
+$(7,31,127,2047)$ & $56{,}413{,}273$ & (alg.\ cert.) & Mersenne $q=(3,5,7,11)$ & $0$ & $\mathbf{0}$ & $(N-1)T$ ($\forall T\ge 1$) \\
+\bottomrule
+\end{tabular}
+\caption{Pairwise-coprime odd 3D counterexamples versus Frobenius/Mersenne zero-bicycle boxes.}
+\label{tab:3d}
+\end{table}
+
+\section{Boundary-Defect Perturbation, 2D Thermodynamic Limit, and Parity Phase Diagram}
+\label{sec:defect-phase}
+
+\subsection{Localized Boundary-Defect Recursion and Arbitrary 2D \texorpdfstring{$L \times L$}{L x L} Limit}
+
+\begin{theorem}[Localized Boundary-Defect Recursion and 2D $L \times L$ Limit]
+\label{thm:defect}
+\leavevmode
+\begin{enumerate}
+\item Let $G = (V, E_{\mathrm{core}} \sqcup F)$ with $m := \abs{F}$ and $A := V(F)$. Set $U_0 := U_{G_{\mathrm{core}}} H^{\otimes N}$, $D := \prod_{e \in F} \exp(i\frac{\pi}{8} Z_e)$, $U := U_{\mathrm{KIM}}(G) = D U_0$, and $E_j := U^j U_0^{-j}$ ($E_0 = I$). Put $S_0 := \varnothing$, $S_{j+1} := A \cup N_{\mathrm{core}}[S_j]$ (with $N_{\mathrm{core}}[S] := S \cup \{v : \exists u \in S,\allowbreak \{u,v\} \in E_{\mathrm{core}}\}$), $E_{\mathrm{core}}(S_j) :=\allowbreak \{e \in E_{\mathrm{core}} : e \cap S_j \ne \varnothing\}$, and $B_j := \prod_{e \in E_{\mathrm{core}}(S_j)} \exp(i\frac{\pi}{8} Z_e)$. Then $\supp(E_j) \subseteq S_j$ and
+\[
+E_{j+1} = D \cdot B_j\big(H^{\otimes S_j} E_j H^{\otimes S_j}\big) B_j^\dagger \qquad (\forall j \ge 0).
+\]
+Consequently, for every $T \ge 1$,
+\[
+\T_{\mathrm{borrowed}}(U^T) \ge s_T(U) \ge s_T(U_0) - T m - 2 \sum_{j=0}^{T-1} \abs{E_{\mathrm{core}}(S_j)}.
+\]
+\item For every open 2D square grid $P_L \square P_L$ ($L \ge 3$, odd or even), putting $w = L$ ($L$ odd) or $w = L - 1$ ($L$ even), $h = w - 2$, and $U_L := U_{\mathrm{KIM}}(P_L \square P_L)$,
+\begin{align*}
+\T_{\mathrm{borrowed}}(U_L^T)
+&\ge s_T(U_L)
+\ge (wh - 1)T - 8 L T^2 \\
+&\ge \big((L-1)(L-3) - 1\big)T - 8 L T^2.
+\end{align*}
+Hence along every sequence $L \to \infty$ with $T = o(L)$,
+\[
+\lim_{\substack{L \to \infty \\ T = o(L)}} \frac{s_T(U_L)}{L^2 T} = 1,
+\qquad
+1 \le \liminf \frac{\T_{\mathrm{borrowed}}(U_L^T)}{L^2 T}
+\le \limsup \frac{\T_{\mathrm{borrowed}}(U_L^T)}{L^2 T} \le 2.
+\]
+Moreover, for every fixed $T \ge 1$, the spatial gate-density limit $\lim_{L\to\infty}\T_{\mathrm{borrowed}}(U_L^T)/(L^2 T)$ exists and lies in $[1, 2]$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) Clearly $E_0 = I$ has $\supp(E_0) = \varnothing = S_0$, and $E_{j+1} = D U_0 E_j U_0^\dagger$. Factoring $U_0 = U_{G_{\mathrm{core}}} H^{\otimes N}$, the exterior Hadamards outside $S_j$ commute past $E_j$ and cancel, yielding $X_j := H^{\otimes S_j} E_j H^{\otimes S_j}$ still supported inside $S_j$. Writing $U_{G_{\mathrm{core}}} = B_j C_j$ where $C_j$ consists of core edges disjoint from $S_j$, we have $[C_j, X_j] = [C_j, B_j] = 0$, giving $E_{j+1} = D B_j X_j B_j^\dagger$ with $\supp(E_{j+1}) \subseteq A \cup N_{\mathrm{core}}[S_j] = S_{j+1}$. Lemma~\ref{lem:one-t} gives $\T_{\mathrm{borrowed}}(E_{j+1}) \le m + 2\abs{E_{\mathrm{core}}(S_j)} + \T_{\mathrm{borrowed}}(E_j)$, so $\T_{\mathrm{borrowed}}(E_T) \le Tm + 2\sum_{j=0}^{T-1}\abs{E_{\mathrm{core}}(S_j)}$. Since $U_0^T = E_T^\dagger U^T$ and $s(E_T^\dagger) = s(E_T)$ (PTM transpose), subadditivity of $s(\cdot)$ gives $s_T(U_0) \le s(E_T) + s_T(U) \le \T_{\mathrm{borrowed}}(E_T) + s_T(U)$.
+
+(2) Retaining the corner subgrid $P_w \square P_h$ (with isolated outer vertices receiving only $H$) deletes $2$ rows for odd $L$ ($m = 4L - 2$) and $1$ column plus $3$ rows for even $L$ ($m = 8L - 10$). Inside the core vertex set $V_{\mathrm{core}}$ (excluding isolated outer vertices), $A \cap V_{\mathrm{core}}$ lies on at most two perimeter segments, so $S_j \cap V_{\mathrm{core}}$ occupies at most two boundary strips of width $j$, each touched by at most $jL$ parallel and $jL$ perpendicular core edges, giving $\abs{E_{\mathrm{core}}(S_j)} \le 4jL$ ($\forall j \ge 0$). Thus $Tm + 2\sum_{j=0}^{T-1}\abs{E_{\mathrm{core}}(S_j)} \le 8LT + 4LT(T-1) \le 8LT^2$. Theorems~\ref{thm:ballistic} and~\ref{thm:grids}(3) give $s_T(U_0) = (wh-1)T$. Since $s_1(U_L) \le L^2 - 1$ and $\abs{E} = 2L(L-1)$, dividing by $L^2 T$ yields $s_T/(L^2 T) \to 1$ when $T = o(L)$ and gate density $\liminf/\limsup \in [1, 2]$. For fixed $T \ge 1$, tiling $P_L\square P_L$ by $\lfloor L/b\rfloor^2$ disjoint $b \times b$ blocks deletes $O(L^2/b + bL)$ edges, each with an $O_T(1)$ neighborhood under degree~$4$; applying part~(1) to $U_L^T = E_T U_{\mathrm{tile}}^T$ yields $\T_{\mathrm{borrowed}}(U_L^T)/(L^2 T) \le \T_{\mathrm{borrowed}}(U_b^T)/(b^2 T) + O_T(1/b + b/L)$, and letting $L \to \infty$ then $b \to \infty$ along a $\liminf$ subsequence proves existence of the spatial limit.
+\end{proof}
+
+\subsection{Parity Phase Diagram, All-Time Proof for \texorpdfstring{$P_4$}{P4}, and Tight \texorpdfstring{$C_4$}{C4} Bound}
+
+\begin{theorem}[Even-Vertex Revivals, All-Time $P_4$ Proof, and Tight $C_4$ Lagrangian Degree]
+\label{thm:phase}
+\leavevmode
+\begin{enumerate}
+\item Under exact $\Z[\rho]$ PTM evolution: $P_2$ ($\dim\B = 0$) has minimal Clifford revival at $T = 4$ and minimal PTM identity at $T = 16$; $K_4$ ($\dim\B = 2$) has minimal Clifford revival at $T = 12$ and minimal PTM identity at $T = 48$; $C_4$ ($2 \times 2$ square, $\dim\B = 1$) has exact $\sde_\rho$ trajectory
+\[
+2,4,6,6,6,6,6,6,6,4,4,2,4,4,6,6,6,6,6,6,6,4,2,0,2,4,6,6
+\qquad (T = 1, \dots, 28),
+\]
+with minimal Clifford revival equal to minimal PTM identity revival at $T = 24$ ($R_{U^{24}} = I_{256}$).
+\item For the $4$-qubit open chain $P_4$, $s_1(U_{\mathrm{KIM}}(P_4)) = 3$ and for \emph{every} $T \ge 2$,
+\[
+s_T\!\big(U_{\mathrm{KIM}}(P_4)\big) = T + 4.
+\]
+\item For every connected bipartite graph $G$ with $\dim\B(G) = 0$, the top layer of $U_G$ (and $U_{\mathrm{KIM}}(G)$) is an affine Lagrangian subspace, so $\mathfrak{d}(f_{U_G}) = \mathfrak{d}(f_{U_{\mathrm{KIM}}(G)}) = 0$. On $C_4$ ($\dim\B = 1$, $s(U_{C_4}) = 2$), the reduced top-layer support has size $56$ with $1$-dimensional period space, giving $\mathfrak{d} \ge 1$, while the lifted Lagrangian foliation gives $\mathfrak{d} \le 1$, hence $\mathfrak{d}(f_{U_{C_4}}) = \mathfrak{d}(f_{U_{\mathrm{KIM}}(C_4)}) = 1$; by~\cite[Theorem~1 \& Proposition~1]{CRGII} (and independently Remark~\ref{rem:c4-direct}),
+\[
+\T_{\mathrm{borrowed}}(U_{C_4}) = \T(U_{C_4}) = 4 > 2 = s(U_{C_4}).
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) Certified directly over $\Z[\rho]$ by exact full-column PTM evolution (Part~D of {\small\texttt{verify\_\allowbreak paper3\_\allowbreak kim\_\allowbreak bicycle.py}}). Here $s(U^T) = 0$ certifies Cliffordness: for the PTM $R$ of an actual unitary with entries $a_i + b_i\rho \in \Z[\rho]$, comparing constant terms in $\sum_i (a_i + b_i\rho)^2 = 1$ gives $\sum_i (a_i^2 + 2 b_i^2) = 1$, forcing $R$ to be a signed permutation matrix normalizing the Pauli group, hence Clifford.
+
+(2) Partition the $256$ Pauli basis operators under nonzero transitions of $R := R_{U_{\mathrm{KIM}}(P_4)}$ into $15$ closed blocks of sizes $\{1,1,2,8,8,8,8,12,12,16,16,32,36,48,48\}$. Put $A := \rho R$ and $D_j := 4 A^j = \rho^{j+4} R^j$. On every block of size $r$, Part~D verifies directly in $\Z[\rho]$ that $D_j \in \Z[\rho]^{r \times r}$ ($0 \le j \le r$) and computes the monic characteristic polynomial $\chi_A(x) = \sum_{k=0}^r c_k x^{r-k}$ via Newton's identities $4k c_k = -\sum_{i=1}^k c_{k-i}\Tr(D_i)$ ($c_0 = 1$), checking exact integrality $c_k \in \Z[\rho]$. Applying Cayley--Hamilton to $A$ over $\Q(\rho)$ and multiplying by $4 A^j$ yields the integral recurrence $D_{j+r} = -\sum_{k=1}^r c_k D_{j+r-k}$, proving $D_j \in \Z[\rho]^{r \times r}$ for all $j \ge 0$ and thus $s_T \le T + 4$ for all $T \ge 0$. Reducing this integral recurrence modulo $\rho$ on the $36$-dimensional block containing $(a, b) = (0, 5)$---where exact computation checks $D_2, \dots, D_{36} \not\equiv 0 \pmod{\rho}$ and $\chi_A(x) \equiv x^{36} + x^{35} \pmod{\rho}$---gives $D_{j+36} \equiv D_{j+35} \pmod{\rho}$ for all $j \ge 0$. Induction gives $D_T \not\equiv 0 \pmod{\rho}$ and thus $s_T = T + 4$ for all $T \ge 2$ ($s_1 = 3$ checked directly).
+
+(3) On connected bipartite $G$ with $\dim\B(G) = 0$, Theorem~\ref{thm:bicycle}(3) gives top-layer support $a' = a \in a_* + \langle \one\rangle$, $c = b \oplus b' \in \one^\perp$. Quotienting $\{a' = a\} \subset W \oplus W$ by its radical $\{(0,b,0,b)\}$ yields symplectic coordinates $(a, c)$ with form $a \cdot \tilde{c} + c \cdot \tilde{a}$. Its direction subspace $\langle\one\rangle \times \one^\perp$ is $N$-dimensional and isotropic (hence Lagrangian), so $(a_* + \langle\one\rangle) \times \one^\perp$ and its preimage in $W \oplus W$ are affine Lagrangian, giving $\mathfrak{d}(f_{U_G}) = 0$. On $C_4$, the $12$ two-edge cuts and $2$ four-edge cuts produce $56$ reduced top-layer points whose period space is $1$-dimensional ($\{(0,0),(1111,0)\}$), giving full period dimension at most $1 + 4 = 5 < 8$ and forcing $\mathfrak{d}(f_{U_{C_4}}) \ge 1$. For $\mathfrak{d} \le 1$, let $\mathcal{L}_0 \subset W \oplus W$ be the $8$-dimensional lifted Lagrangian subspace (full preimage inside $C := \{a' = a\}$ of $\langle\one\rangle \times \one^\perp$). Cosets disjoint from $C$, with odd-weight $c = b \oplus b'$, or with non-peak $a$ have empty intersection with $\supp(f_{U_{C_4}})$. On every remaining coset, $a$ and $a \oplus \one$ induce the same cut graph, $b \in \F_2^4$ is free (dimension~$4$), and only $c$ is restricted to a $2$-dimensional subspace (size~$4$) inside the $3$-dimensional space $\one^\perp$: for each of the $12$ two-edge cuts, $G_a$ is acyclic so the $c$-section is $\im(B_{G_a})$ (dimension~$2$); for each of the $2$ four-edge cuts ($G_a = C_4$), $q(E(C_4)) = 0$ makes $1 + (-1)^{\abs{F}}$ retain exactly the $3$-dimensional space $D := \{F \subseteq E(C_4) : \abs{F} \text{ even}\}$ ($\ker(\partial|_D) = \langle E(C_4)\rangle$), whose vertex-space image $\partial(D) \cong D / \langle E(C_4)\rangle$ is a $2$-dimensional subspace of $\one^\perp$ (size~$4$, equal to $\{0, 5, 10, 15\}$ in cyclic vertex-mask order). Hence every nonempty coset intersection with $\mathcal{L}_0$ is a $(1 + 4 + 2) = 7$-dimensional affine hyperplane inside the $8$-dimensional coset, whose indicator has $\F_2$-degree $\le 1$. Thus $\mathfrak{d}(f_{U_{C_4}}) = 1$. Since $H^{\otimes N}$ acts by a symplectic permutation, $\mathfrak{d}(f_{U_{\mathrm{KIM}}(G)}) = \mathfrak{d}(f_{U_G})$. By~\cite[Theorem~1 \& Proposition~1]{CRGII} and Lemma~\ref{lem:one-t}(1), $4 \ge \T_{\mathrm{borrowed}}(U_{C_4}) \ge 2 + 1 + 1 = 4$.
+\end{proof}
+
+\begin{remark}[Self-Contained Proof of $\T_{\mathrm{borrowed}}(U_{C_4}) \ge 4$]
+\label{rem:c4-direct}
+Suppose $U_{C_4} \otimes I_{2^a}$ could be realized with $t \le 3$ $T^{\pm 1}$ gates. Conjugating each $T^{\pm 1}$ past intermediate Cliffords yields $t$ Pauli-axis $\pi/8$ rotations followed by a final Clifford with symplectic action $S$ on $\F_2^{2(4+a)}$. If the $t$ Pauli axes span dimension $r \le 2$, their common centralizer $Q \subset \F_2^{2(4+a)}$ has dimension $8 + 2a - r \ge 6 + 2a$; every $q \in Q$ commutes with all $t$ rotations, so conjugating $H_q$ maps $H_q \mapsto \pm H_{Sq}$ (with real unit phase ratios on nonzero PTM entries), yielding an injective translation period subspace $\{(q, Sq) : q \in Q\}$ of the top layer of dimension $8 + 2a - r \ge 6 + 2a$, contradicting the exact full period dimension $5 + 2a$. If $t = 3$ and the three axes are linearly independent, symplectic nondegeneracy supplies a Pauli input anticommuting with all three; the unflipped branch has amplitude $\pm\rho^{-3}$ and independence forbids any other branch from colliding on the same output Pauli, contradicting $s(U_{C_4}) = 2$.
+\end{remark}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular}{@{}lrrlll@{}}
+\toprule
+Graph $G$ & $N$ & $\dim\B$ & $s_T$ or proven bound & Clifford/PTM Id. & Regime \\
+\midrule
+$P_2$ & $2$ & $0$ & $1,2,1,0,\dots$ & $4 / 16$ & Even exact revival \\
+$C_4$ ($2\times 2$) & $4$ & $1$ & bounded $\le 6$ & $24 / 24$ & PTM identity revival ($\mathfrak{d}=1$) \\
+$K_4$ & $4$ & $\mathbf{2}$ & bounded $\le 6$ & $12 / 48$ & Non-bipartite revival \\
+$P_4$ & $4$ & $0$ & $s_1=3$; $T+4$ ($T\ge 2$) & $\infty$ & All-time reduced-slope \\
+Odd trees ($N{>}1$) & odd ${>}1$ & $0$ & $(N-1)T$ ($\forall T\ge 1$) & $\infty$ & Zero-gap $\T_{\mathrm{borrowed}}=\T=(N-1)T$ \\
+Coprime odd 2D ($N{>}1$) & odd ${>}1$ & $0$ & $(L_1L_2-1)T$ ($\forall T\ge 1$) & $\infty$ & Full-speed 2D ballistic \\
+Mersenne $D$-D & odd ${>}1$ & $0$ & $(N-1)T$ ($\forall T\ge 1$) & $\infty$ & Full-speed arb.-$D$ (Thm.~\ref{thm:grids}(5)) \\
+$P_L\square P_L$ ($L\ge 3$) & $L^2$ & $L-1$ & $\ge((L-1)(L-3)-1)T-8LT^2$ & open\textsuperscript{$\dagger$} & $\sde_\rho$ density $\to 1$ ($T{=}o(L)$) \\
+\bottomrule
+\end{tabular}
+\caption{Arithmetic phase diagram of pure two-body kicked Ising dynamics $U_{\mathrm{KIM}}(G)$. \textsuperscript{$\dagger$}No revival occurs whenever the stated lower bound is strictly positive (in particular, eventually along every $T = o(L)$ sequence).}
+\label{tab:phase}
+\end{table}
+
+\section{Scope, Resource Boundaries, and Verification Certificate}
+\label{sec:scope}
+
+All results in this paper govern \emph{exact} PTM denominator exponents $s_T$ and exact borrowed-ancilla or ancilla-free Clifford+$T$ counts ($\T_{\mathrm{borrowed}}, \T$); they do not bound approximate synthesis at $\varepsilon > 0$ or approximate stabilizer rank $\chi_\delta$ (cf.~\cite[Section~5.3]{CRGI}), nor clean-ancilla circuits leaving unconstrained orthogonal blocks. Likewise, $R_{U^m} = I$ proves $U^m = e^{i\phi} I$ modulo global phase. Open directions include narrowing the 2D square-lattice gate-density window $[1, 2]$, determining exact slopes of even chains $P_{2k}$ ($k \ge 3$), and extending Theorem~\ref{thm:defect} to arbitrary cubic boxes $P_L^{\square D}$ ($D \ge 3$).
+
+The pure-integer, zero-float, standard-library-only script {\small\texttt{verify\_\allowbreak paper3\_\allowbreak kim\_\allowbreak bicycle.py}} (in \texttt{../code/}) certifies the following finite instances and algebraic certificates:
+\begin{itemize}
+\item \textbf{SHA-256:} {\small\texttt{beadb2b2fab310cb2e0eb5179245d75dc144069410c2a471e049bc704c00a167}}
+\item \textbf{Invocation:} {\small\texttt{python3 -B -W error verify\_\allowbreak paper3\_\allowbreak kim\_\allowbreak bicycle.py}} ($\approx 4.3\,$s; rejects \texttt{-O}; static AST screening on this script verifies zero float/complex literals, zero true-division \texttt{/}, and exact-integer imports only, restricting \texttt{math} to \texttt{gcd}).
+\item \textbf{Coverage:} Exact $\Z[\zeta_{16}]$ $1$-$T$ edge identity ($w^8=-1$, exhaustive $64$-pair basis table and multi-term convolution/cancellation checks), single-edge PTM anchors and orthogonality, exhaustive consistency of Theorem~\ref{thm:bicycle}'s rank formula over all $33{,}866$ $(G, a)$ pairs at $b=0$ for $N \le 5$ plus $N \le 4$ independent space intersection, exhaustive $16{,}932$ full-edge $(G,a,b)$ columns (with audited full-edge call boundary and exact observed-set lock), and all $1{,}074$ zero-bicycle top-layer pairs (Part~A); $64$ path polynomials, $324$ 2D grids checking Theorem~\ref{thm:grids}(3)'s $\gcd(L_1,L_2)-1$ specialization directly against GF(2) Laplacian ranks, plus $343$ 3D grids and $8$ fresh 3D/4D mixed-parity and edge-case grids ($7$ mixed-parity plus $1$ all-odd 4D) checking Theorem~\ref{thm:grids}(2) (Part~B); dual GF(2) and splitting-field checks of $(3,11,31)$, $(7,19,27)$, $(9,11,31)$, direct GF(2) ranks of zero-bicycle 3D boxes, and Mersenne $\F_2[x]$ certificates explicitly asserted for all five $q \in \{3,5,7,9,11\}$ (Part~C); exact $\Z[\rho]$ evolution of $P_3$ (full PTM, $T=1..12$), all three $5$-vertex tree classes (checkerboard column with odd diagonal constant term, $T=1..10$), $P_2$ ($4/16$), $K_4$ ($\dim\B = 2$, $12/48$), $C_4$ ($T=1..28$, $24/24$), and the $15$-block $P_4$ Newton/Cayley--Hamilton all-time certificate (Part~D); $256\times 256$ localized recursion on $C_4$ with core $C_4 \setminus \{e\} = P_4$ ($j=1..4$), exact 2D untouched-rectangle oracle and $|E_{\mathrm{core}}(S_j)| \le 4jL$ ($L=3..20$, $j=0..6$), single-step period-space checks on $C_4$, $2\times 3$, and $3\times 5$, plus direct certification of all $14$ $C_4$ affine-plane $c$-sections and $\partial(D) = \{0,5,10,15\}$ confirming $\mathfrak{d}(f_{U_{C_4}}) \le 1$ (Part~E).
+\end{itemize}
+
+\begin{thebibliography}{9}
+\bibitem{CRGI}
+Coglib Research Group, \emph{Exact Thermodynamic-Limit $2$-Adic Floquet Complexity and Volume-Law Approximate Stabilizer Rank of Interacting Spin Systems}, Companion Paper~I, Dec.~17, 2026, Zenodo Concept DOI \texttt{10.5281/zenodo.25321646}, \url{https://github.com/Hamiogian/floquet-magic-symplectic-synthesis}.
+\bibitem{CRGII}
+Coglib Research Group, \emph{Symplectic Lagrangian Degree, Coisotropic Reduction, Universal Degree-$3$ Short-Word Exclusion, and Dual-Embedding Minor Bounds for Clifford+$T$ Synthesis}, Companion Paper~II, Dec.~17, 2026, Zenodo Concept DOI \texttt{10.5281/zenodo.25321646}.
+\bibitem{GKMR14}
+D.~Gosset, V.~Kliuchnikov, M.~Mosca, and V.~Russo, \emph{An algorithm for the $T$-count}, Quantum Inf.\ Comput.\ \textbf{14}(15--16), 1261--1276 (2014), arXiv:1308.4134.
+\bibitem{RR78}
+P.~Rosenstiehl and R.~C.~Read, \emph{On the principal edge tripartition of a graph}, Ann.\ Discrete Math.\ \textbf{3}, 195--226 (1978).
+\bibitem{Sha75}
+H.~Shank, \emph{The theory of left-right paths}, in \emph{Combinatorial Mathematics~III}, Lecture Notes in Math.\ \textbf{452}, Springer (1975), pp.~42--54.
+\end{thebibliography}
+
+\end{document}

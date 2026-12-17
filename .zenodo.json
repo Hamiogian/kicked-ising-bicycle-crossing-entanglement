@@ -1,0 +1,27 @@
+{
+  "title": "Exact Graph-Bicycle Complexity of Pure Two-Body Kicked Ising Models and Unconditional Arbitrary-Dimension Finite-Fidelity Crossing-Entanglement Lower Bounds",
+  "description": "Two standalone companion technical papers (English PDF, LaTeX source, English Markdown, and Chinese Markdown) together with two zero-dependency exact Python verification scripts certifying all finite integer, rational interval, and combinatorial certificates. Paper III establishes the exact graph-bicycle Pauli Transfer Matrix denominator formula sde_rho = rank_F2(L_{G_a}) = r(G_a) - dim B(G_a) for pure 2-body kicked Ising dynamics on arbitrary finite simple graphs, zero-gap all-time ballistic borrowed-ancilla T-count compilation on odd-vertex trees, an arbitrary-dimension Jordan-block grid bicycle formula (with 3D pairwise-coprime counterexamples and infinite Mersenne families), exact P_4 all-time complexity s_T = T + 4, and single-step C_4 Lagrangian degree d_L = 1. Paper IV establishes unconditional arbitrary-dimension finite-fidelity crossing-entanglement lower bounds via Euclidean and Arithmetic Tensor Geometry, matching asymptotic leading exponents for d-dimensional cross-polytopes (||t||_2) and balanced regular 2M-gons (m / sin(pi/(2M))), exact SDP/Gram uniqueness for any three distinct antipodal cuts (regular hexagon, Delta = 3), and the exact 3 -> sqrt(5) -> 2 -> sqrt(3) branch-count hierarchy. Attribution: Coglib Research Group (AI-generated and adversarially audited technical record; no human personal authorship is claimed; released as an open, non-peer-reviewed technical record).",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Coglib Research Group"
+    }
+  ],
+  "keywords": [
+    "quantum-computing",
+    "quantum-information",
+    "quantum-many-body",
+    "kicked-ising",
+    "floquet",
+    "entanglement",
+    "tensor-networks",
+    "clifford-t",
+    "graph-theory",
+    "bicycle-space",
+    "quantum-complexity",
+    "arithmetic-tensor-geometry"
+  ]
+}
